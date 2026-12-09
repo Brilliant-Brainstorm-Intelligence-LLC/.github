@@ -33,6 +33,10 @@ Our public repositories provide reusable tools, sanitized patterns, and technica
 
 ## Featured work
 
+### BBI Edge Distributor Reconciliation
+
+A distributor may use several names for one customer. In a demo with fictional records, the app suggests which ERP customer a tracing row belongs to and sends uncertain matches to a reviewer. Operations teams can open a customer’s sales total to see the source rows behind it.
+
 ### BBI AI Readiness Diagnostic Kit — Released
 
 **Problem:** AI programs often start with a model or vendor before readiness is inspectable.  
