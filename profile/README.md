@@ -37,6 +37,12 @@ Our public repositories provide reusable tools, sanitized patterns, and technica
 
 A distributor may use several names for one customer. In a demo with fictional records, the app suggests which ERP customer a tracing row belongs to and sends uncertain matches to a reviewer. Operations teams can open a customer’s sales total to see the source rows behind it.
 
+### Manufacturing operations in AWS
+
+Why are four units missing? In a supply planning exercise, a quality hold and a late delivery caused the same shortage. One called for a release check with Quality. The other called for a new arrival date from the supplier.
+
+[Explore four synthetic lab results](https://github.com/Brilliant-Brainstorm-Intelligence-LLC/bbi-public-proof-registry/blob/main/docs/manufacturing-aws-labs.md) covering receipt lookup, supply planning, AI-assisted shipment review with human approval, and secure storage that kept a repeated save from doubling shipment totals. A separate [recovery test](https://github.com/Brilliant-Brainstorm-Intelligence-LLC/bbi-public-proof-registry/blob/main/docs/distributor-reconciliation-rollback.md) shows how the team verified a manual rollback after a controlled failure.
+
 ### BBI AI Readiness Diagnostic Kit — Released
 
 **Problem:** AI programs often start with a model or vendor before readiness is inspectable.  
